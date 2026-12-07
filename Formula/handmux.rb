@@ -1,8 +1,8 @@
 class Handmux < Formula
   desc "Mobile-web gateway to a shared tmux server"
   homepage "https://handmux.com"
-  url "https://registry.npmjs.org/handmux/-/handmux-0.37.0.tgz"
-  sha256 "95219b5a64880b1dd7983842cc62f9c24589d7db4a67f618e365847843356ecc"
+  url "https://registry.npmjs.org/handmux/-/handmux-0.37.1.tgz"
+  sha256 "525756bd66074bc29139bb9ca0fb2e97ac868d491c7c403598d5310c9da1df5a"
   license "AGPL-3.0-only"
 
   livecheck do
